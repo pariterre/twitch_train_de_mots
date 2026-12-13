@@ -1,6 +1,6 @@
 import 'package:common/blueberry_war/models/blueberry_agent.dart';
 import 'package:common/generic/models/generic_listener.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vector_math/vector_math.dart' as vector_math;
 
 class BlueberryContainer extends StatefulWidget {

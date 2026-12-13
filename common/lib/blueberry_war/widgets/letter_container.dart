@@ -2,7 +2,7 @@ import 'package:common/blueberry_war/models/letter_agent.dart';
 import 'package:common/generic/models/generic_listener.dart';
 import 'package:common/generic/models/serializable_game_state.dart';
 import 'package:common/generic/widgets/letter_displayer_common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vector_math/vector_math.dart' as vector_math;
 
 class LetterContainer extends StatefulWidget {

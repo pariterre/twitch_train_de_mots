@@ -4,7 +4,7 @@ import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/widgets/letter_displayer_common.dart';
 import 'package:common/treasure_hunt/models/serializable_treasure_hunt_game_state.dart';
 import 'package:common/treasure_hunt/widgets/treasure_hunt_game_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/game_manager.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/frontend_text_input.dart';

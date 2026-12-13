@@ -1,7 +1,7 @@
 import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/warehouse_cleaning/models/avatar_agent.dart';
 import 'package:common/warehouse_cleaning/models/warehouse_cleaning_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 import 'package:train_de_mots/generic/widgets/theme_card.dart';
 import 'package:train_de_mots/warehouse_cleaning/widgets/warehouse_cleaning_letter_displayer.dart';

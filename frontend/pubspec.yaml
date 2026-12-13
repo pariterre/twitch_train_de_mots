@@ -18,6 +18,7 @@ dependencies:
   vector_math: ^2.1.4
   dart_jsonwebtoken: ^3.3.1
   shared_preferences: ^2.2.0
+  material_ui: ^1.13.0
 
 dependency_overrides:
   common:

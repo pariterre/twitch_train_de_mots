@@ -1,5 +1,5 @@
 import 'package:common/generic/widgets/background.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 import 'package:twitch_manager/twitch_app.dart';
 

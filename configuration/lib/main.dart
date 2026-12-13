@@ -1,5 +1,5 @@
 import 'package:configuration/screens/main_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:logging/logging.dart';
 
 void main() {

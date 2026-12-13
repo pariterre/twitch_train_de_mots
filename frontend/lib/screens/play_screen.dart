@@ -4,7 +4,7 @@ import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/widgets/clock.dart';
 import 'package:common/generic/widgets/letter_displayer_common.dart';
 import 'package:common/generic/widgets/themed_elevated_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/game_manager.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/animations_overlay.dart';

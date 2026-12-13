@@ -5,7 +5,7 @@ import 'package:common/generic/models/game_status.dart';
 import 'package:common/generic/widgets/letter_displayer_common.dart';
 import 'package:common/warehouse_cleaning/models/serializable_warehouse_cleaning_game_state.dart';
 import 'package:common/warehouse_cleaning/widgets/warehouse_cleaning_game_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/game_manager.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/frontend_text_input.dart';

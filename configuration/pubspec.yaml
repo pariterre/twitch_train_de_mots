@@ -13,6 +13,7 @@ dependencies:
   common:
     path: ../common
   url_launcher: ^6.2.5
+  material_ui: ^1.13.0
 
 dev_dependencies:
   flutter_lints: ^5.0.0

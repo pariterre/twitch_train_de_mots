@@ -1,7 +1,7 @@
 import 'package:common/blueberry_war/models/blueberry_war_game_manager_helpers.dart';
 import 'package:common/blueberry_war/widgets/blueberry_war_playing_field.dart';
 import 'package:common/generic/managers/serializable_controllable_timer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/blueberry_war/widgets/blueberry_war_animated_text_overlay.dart';
 import 'package:train_de_mots/blueberry_war/widgets/blueberry_war_header.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';

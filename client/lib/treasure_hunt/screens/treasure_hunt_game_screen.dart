@@ -1,5 +1,5 @@
 import 'package:common/treasure_hunt/widgets/treasure_hunt_game_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 import 'package:train_de_mots/treasure_hunt/widgets/treasure_hunt_animated_text_overlay.dart';
 import 'package:train_de_mots/treasure_hunt/widgets/treasure_hunt_header.dart';

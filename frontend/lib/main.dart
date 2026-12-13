@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/main_extension.dart';
 import 'package:logging/logging.dart';

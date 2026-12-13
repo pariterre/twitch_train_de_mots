@@ -1,7 +1,7 @@
 import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/models/serializable_game_state.dart';
 import 'package:common/generic/models/valuable_letter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const double _baseLetterWidth = 80 * 0.9;
 const double _baseLetterHeight = 90 * 0.9;

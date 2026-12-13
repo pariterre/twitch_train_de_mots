@@ -1,7 +1,7 @@
 import 'package:common/generic/widgets/fireworks.dart';
 import 'package:common/generic/widgets/letter_displayer_common.dart';
 import 'package:common/warehouse_cleaning/models/warehouse_cleaning_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 
 class WarehouseCleaningLetterDisplayer extends StatefulWidget {

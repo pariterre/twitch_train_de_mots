@@ -1,6 +1,6 @@
 import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/models/mini_games.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/blueberry_war/screens/blueberry_war_game_screen.dart';
 import 'package:train_de_mots/fix_tracks/screens/fix_tracks_game_screen.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';

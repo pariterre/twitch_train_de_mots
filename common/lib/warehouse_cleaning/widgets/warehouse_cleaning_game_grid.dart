@@ -7,7 +7,7 @@ import 'package:common/warehouse_cleaning/models/warehouse_cleaning_grid.dart';
 import 'package:common/warehouse_cleaning/widgets/avatar_container.dart';
 import 'package:common/warehouse_cleaning/widgets/box_container.dart';
 import 'package:common/warehouse_cleaning/widgets/letter_container.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vector_math/vector_math.dart' as vector_math;
 
 class WarehouseCleaningGameGrid extends StatelessWidget {

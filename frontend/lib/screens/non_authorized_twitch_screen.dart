@@ -1,6 +1,6 @@
 import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/widgets/themed_elevated_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/header.dart';
 import 'package:frontend/widgets/scaled_screen.dart';

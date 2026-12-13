@@ -1,5 +1,5 @@
 import 'package:common/fix_tracks/widgets/fix_tracks_game_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/fix_tracks/managers/fix_tracks_game_manager.dart';
 import 'package:train_de_mots/fix_tracks/widgets/fix_tracks_animated_text_overlay.dart';
 import 'package:train_de_mots/fix_tracks/widgets/fix_tracks_header.dart';

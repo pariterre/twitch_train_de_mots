@@ -6,7 +6,7 @@ import 'package:common/generic/widgets/bouncy_container.dart';
 import 'package:common/generic/widgets/growing_widget.dart';
 import 'package:common/generic/widgets/horizontal_scroller.dart';
 import 'package:common/generic/widgets/themed_elevated_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/database_manager.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 import 'package:train_de_mots/generic/widgets/parchment_dialog.dart';

@@ -3,7 +3,7 @@ import 'package:common/generic/models/game_status.dart';
 import 'package:common/generic/widgets/clock.dart';
 import 'package:common/generic/widgets/fireworks.dart';
 import 'package:common/generic/widgets/growing_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 import 'package:train_de_mots/words_train/models/word_solution.dart';
 

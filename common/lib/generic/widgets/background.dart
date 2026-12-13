@@ -1,6 +1,6 @@
 import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/widgets/snowfall_overlay.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:logging/logging.dart';
 
 final _logger = Logger('Background');

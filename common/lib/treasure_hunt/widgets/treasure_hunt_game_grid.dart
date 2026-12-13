@@ -1,6 +1,6 @@
 import 'package:common/treasure_hunt/models/treasure_hunt_grid.dart';
 import 'package:common/treasure_hunt/widgets/treasure_hunt_game_tile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TreasureHuntGameGrid extends StatelessWidget {
   const TreasureHuntGameGrid({

@@ -1,6 +1,6 @@
 import 'package:common/generic/managers/theme_manager.dart';
 import 'package:common/generic/widgets/bouncy_container.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 
 class TreasureHuntAnimatedTextOverlay extends StatefulWidget {

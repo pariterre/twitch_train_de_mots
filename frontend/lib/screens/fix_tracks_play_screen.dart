@@ -3,7 +3,7 @@ import 'dart:math';
 import 'package:common/fix_tracks/models/serializable_fix_tracks_game_state.dart';
 import 'package:common/fix_tracks/widgets/fix_tracks_game_grid.dart';
 import 'package:common/generic/managers/theme_manager.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/game_manager.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/frontend_text_input.dart';

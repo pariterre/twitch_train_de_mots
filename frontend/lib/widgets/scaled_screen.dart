@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Lays out [child] on a virtual canvas of [designWidth] logical pixels and
 /// scales it to fill the space left under [header], so the content keeps the

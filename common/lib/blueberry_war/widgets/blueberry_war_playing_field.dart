@@ -4,7 +4,7 @@ import 'package:common/blueberry_war/models/letter_agent.dart';
 import 'package:common/blueberry_war/widgets/blueberry_container.dart';
 import 'package:common/blueberry_war/widgets/letter_container.dart';
 import 'package:common/generic/models/generic_listener.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vector_math/vector_math.dart' as vector_math;
 
 class BlueberryWarPlayingField extends StatelessWidget {

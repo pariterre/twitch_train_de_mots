@@ -1,11 +1,12 @@
-import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    as localizations;
+import 'package:material_ui/material_ui.dart';
 import 'package:logging/logging.dart';
 import 'package:train_de_mots/generic/managers/managers.dart';
 import 'package:train_de_mots/generic/screens/main_screen.dart';
 import 'package:train_de_mots/mocks_configuration.dart';
 import 'package:train_de_mots/release_notes.dart';
 import 'package:twitch_manager/twitch_app.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 
 final _logger = Logger('Main');
 
@@ -44,8 +45,7 @@ class _GlobalTickerState extends State<GlobalTicker>
       supportedLocales: [Locale('fr', '')],
       localizationsDelegates: [
         GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
+        localizations.GlobalWidgetsLocalizations.delegate,
       ],
       builder: (context, child) {
         final images = [

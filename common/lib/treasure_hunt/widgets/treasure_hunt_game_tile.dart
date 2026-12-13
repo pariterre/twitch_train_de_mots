@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:common/treasure_hunt/models/treasure_hunt_grid.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension _TileColor on TileValue {
   Color get color {

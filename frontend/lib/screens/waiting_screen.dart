@@ -3,7 +3,7 @@ import 'package:common/generic/models/game_status.dart';
 import 'package:common/generic/models/success_level.dart';
 import 'package:common/generic/widgets/growing_widget.dart';
 import 'package:common/generic/widgets/themed_elevated_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:frontend/managers/game_manager.dart';
 import 'package:frontend/managers/twitch_manager.dart';
 import 'package:frontend/widgets/header.dart';
