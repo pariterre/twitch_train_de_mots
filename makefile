@@ -12,8 +12,14 @@ FOLDER_TO_KEEP := .well-known cgi-bin $(PLAYERS_SUBFOLER)
 BASE_FOLDER := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 WEB_BUILD_FOLDER := build/web
 
+# Twitch extensions must be compiled with an old Flutter (see .fvmrc, 3.27.4) because
+# they need "--web-renderer html": every newer renderer relies on WebAssembly, which the
+# Twitch Content Security Policy blocks. The sources are copied to LEGACY_FOLDER and
+# downgraded (material_ui -> flutter/material, newer plugin dependencies pinned back).
+LEGACY_FOLDER := $(BASE_FOLDER).legacy_extensions_src
+
 # Make targets
-.PHONY: all list $(PROJECTS)
+.PHONY: all list $(PROJECTS) legacy_extensions_src
 
 all: list
 
@@ -67,10 +73,19 @@ players:
 	rsync -azvP $${PROJECT_FOLDER}/$(WEB_BUILD_FOLDER)/ $${TRAIN_DE_MOTS_SSH_USER}@$${TRAIN_DE_MOTS_SSH_SERVER}:$${TRAIN_DE_MOTS_SSH_FOLDER_CLIENT}/$(PLAYERS_SUBFOLER); \
 	echo "Project built and sent successfully."
 
-extensions:
+legacy_extensions_src:
+	@echo "Preparing the legacy (Flutter 3.27) sources of the extensions..."; \
+	rm -rf $(LEGACY_FOLDER); \
+	mkdir -p $(LEGACY_FOLDER); \
+	rsync -a --exclude build --exclude .dart_tool --exclude .git --exclude pubspec.lock $(BASE_FOLDER)common $(BASE_FOLDER)frontend $(BASE_FOLDER)configuration $(LEGACY_FOLDER)/; \
+	grep -rl --include=*.dart "package:material_ui/material_ui.dart" $(LEGACY_FOLDER) | xargs -r sed -i "s#package:material_ui/material_ui.dart#package:flutter/material.dart#"; \
+	find $(LEGACY_FOLDER) -name pubspec.yaml -exec sed -i '/^\s*material_ui:/d' {} +; \
+	sed -i 's/cupertino_icons: .*/cupertino_icons: ^1.0.8/; s/flutter_secure_storage: .*/flutter_secure_storage: ^10.0.0-beta.4/; s/sqlite3: .*/sqlite3: ^2.9.0/' $(LEGACY_FOLDER)/common/plugins/twitch_manager/pubspec.yaml
+
+extensions: legacy_extensions_src
 	@echo "Building EXTENSIONS project..."; \
-	CONFIGURATION_FOLDER=$(BASE_FOLDER)/configuration; \
-	FRONTEND_FOLDER=$(BASE_FOLDER)/frontend; \
+	CONFIGURATION_FOLDER=$(LEGACY_FOLDER)/configuration; \
+	FRONTEND_FOLDER=$(LEGACY_FOLDER)/frontend; \
 	TARGET_FOLDER=$(BASE_FOLDER)/build; \
 	echo "Building extensions..."; \
 	cd $${CONFIGURATION_FOLDER} && fvm flutter clean && fvm flutter pub get && fvm flutter build web --no-web-resources-cdn --web-renderer html --release --dart-define=USE_TWITCH_PROVIDER=true; \
@@ -86,10 +101,10 @@ extensions:
 	zip -r extensions.zip configuration frontend; \
 	cd $(BASE_FOLDER);
 
-extensions_local:
+extensions_local: legacy_extensions_src
 	@echo "Building EXTENSIONS project..."; \
-	CONFIGURATION_FOLDER=$(BASE_FOLDER)/configuration; \
-	FRONTEND_FOLDER=$(BASE_FOLDER)/frontend; \
+	CONFIGURATION_FOLDER=$(LEGACY_FOLDER)/configuration; \
+	FRONTEND_FOLDER=$(LEGACY_FOLDER)/frontend; \
 	TARGET_FOLDER=$(BASE_FOLDER)/build; \
 	echo "Building extensions..."; \
 	cd $${CONFIGURATION_FOLDER}  && fvm flutter clean && fvm flutter pub get && fvm flutter build web --no-web-resources-cdn --web-renderer html --profile --dart-define=USE_TWITCH_PROVIDER=true --dart-define=USE_LOCAL_EBS=true; \

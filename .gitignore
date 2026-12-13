@@ -9,3 +9,6 @@
 /build/
 
 ebs_database.db
+
+# Downgraded copy used to build the Twitch extensions (see makefile)
+/.legacy_extensions_src/
